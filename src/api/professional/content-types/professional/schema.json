@@ -1,0 +1,90 @@
+{
+  "kind": "collectionType",
+  "collectionName": "professionals",
+  "info": {
+    "singularName": "professional",
+    "pluralName": "professionals",
+    "displayName": "Professional",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user",
+      "mappedBy": "professional"
+    },
+    "profileImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "specialization": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "ratings": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::rating.rating",
+      "mappedBy": "professional"
+    },
+    "yearsExperience": {
+      "type": "integer"
+    },
+    "whatsapp": {
+      "type": "string"
+    },
+    "avgRating": {
+      "type": "decimal"
+    },
+    "responsivenessScore": {
+      "type": "integer"
+    },
+    "isVerified": {
+      "type": "boolean"
+    },
+    "isFeatured": {
+      "type": "boolean"
+    },
+    "businessName": {
+      "type": "string"
+    },
+    "availabilityStatus": {
+      "type": "enumeration",
+      "enum": [
+        "Online",
+        "Busy",
+        "Offline"
+      ]
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "ZipCode": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string",
+      "required": true
+    },
+    "profession": {
+      "type": "string"
+    }
+  }
+}
